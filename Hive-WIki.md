@@ -1,5 +1,3 @@
-# Hive Wiki
-
 This is a place where the project road map will be presented with documentation on the different parts of Hive.
 
 _This project has just started and is in a alpha stage with nothing operational._
