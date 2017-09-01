@@ -1,4 +1,3 @@
-# Road Map
 This page describes the project road map. The road map is organized in sections of planned releases. Each section has a checklist of all the things required to release.
 
 ## Release 0.1.0
