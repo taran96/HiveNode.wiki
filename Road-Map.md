@@ -3,10 +3,10 @@ This page describes the project road map. The road map is organized in sections 
 ## Release 0.1.0
 ###### ALPHA
 #### Features
-- [ ] Create a Job module that is capable of encoding and decoding functions in JSON
+- [x] Create a Job module that is capable of encoding and decoding functions in JSON
 - [x] Make a JobList module that contains a list of all currently possible jobs as actual functions
 - [x] Use GenServer to dispatch tasks
 - [x] Provide a client API for interacting with the GenServer
 #### Actions
-- [ ] Provide tests for features
+- [x] Provide tests for features
 - [ ] Provide developer documentation
