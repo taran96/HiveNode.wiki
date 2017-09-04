@@ -1,6 +1,6 @@
 This page describes the project road map. The road map is organized in sections of planned releases. Each section has a checklist of all the things required to release.
 
-## Release 0.1.0
+## Release 0.1-alpha.1
 ###### ALPHA
 #### Features
 - [x] Create a Job module that is capable of encoding and decoding functions in JSON
@@ -9,4 +9,4 @@ This page describes the project road map. The road map is organized in sections 
 - [x] Provide a client API for interacting with the GenServer
 #### Actions
 - [x] Provide tests for features
-- [ ] Provide developer documentation
+- [x] Provide developer documentation
