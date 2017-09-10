@@ -14,7 +14,7 @@ This page describes the project road map. The road map is organized in sections 
 - [ ] Provide a module to handle messages
 - [ ] Create a Registry of connected peers
 #### Actions
-- [-] Provide a message specification
+- [ ] Provide a message specification
 - [ ] Provide tests for feature
 - [ ] Provide developer documentation
 - [ ] Test a proper deployment on multiple devices
