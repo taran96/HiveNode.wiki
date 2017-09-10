@@ -8,9 +8,13 @@ This page describes the project road map. The road map is organized in sections 
 ## Release 0.1-alpha.3
 ###### ALPHA
 #### Features
-- [ ] Create a GenServer as the RabbitMQ client/server
+- [ ] Create a GenServer as the RabbitMQ server
+- [ ] Create a GenServer as the RabbitMQ client
+- [ ] Provide supervisors for the new GenServers and add them to the supervision tree
+- [ ] Provide a module to handle messages
 - [ ] Create a Registry of connected peers
 #### Actions
+- [-] Provide a message specification
 - [ ] Provide tests for feature
 - [ ] Provide developer documentation
 - [ ] Test a proper deployment on multiple devices
@@ -18,13 +22,13 @@ This page describes the project road map. The road map is organized in sections 
 ## Release 0.1-alpha.2
 ###### ALPHA
 #### Features
-- [ ] Create a supervisor for `Hive.JobServer`
-- [ ] Create a separate supervisor for running jobs (`Task.Supervisor`)
-- [ ] Include the supervisors in the supervision tree 
-- [ ] Add some generic jobs in `Hive.JobList`
+- [x] Create a supervisor for `Hive.JobServer`
+- [x] Create a separate supervisor for running jobs (`Task.Supervisor`)
+- [x] Include the supervisors in the supervision tree 
+- [x] Add some generic jobs in `Hive.JobList`
 #### Actions
-- [ ] Provide tests for features
-- [ ] Provide developer documentation
+- [x] Provide tests for features
+- [x] Provide developer documentation
 
 ## Release 0.1-alpha.1
 ###### ALPHA
