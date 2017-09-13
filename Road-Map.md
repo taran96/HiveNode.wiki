@@ -9,7 +9,7 @@ This page describes the project road map. The road map is organized in sections 
 ###### ALPHA
 #### Features
 - [ ] Create a GenServer as the RabbitMQ server
-- [ ] Create a GenServer as the RabbitMQ client
+- [ ] ~Create a GenServer as the RabbitMQ client~
 - [ ] Provide supervisors for the new GenServers and add them to the supervision tree
 - [ ] Provide a module to handle messages
 - [ ] Create a Registry of connected peers
