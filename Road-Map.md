@@ -1,11 +1,13 @@
 This page describes the project road map. The road map is organized in sections of planned releases. Each section has a checklist of all the things required to release.
-## Future Release Features
-- Allow jobs from other modules
-- Create a HTTP server to allow interactions from other non-Hive clients (separate project)
-- Use the HTTP server to allow Amazon Alexa to interact with the Hive devices (separate project)
-- Create a web server to display a graphical interface for interacting with devices (separate project)
-- Create a mobile app to interact with devices and to present itself as a Hive device (separate project)
-## Release 0.1.1
+
+## Release 0.3.0
+#### Features
+- [ ] Create an outlet for RabbitMQ and jobs to be accessed by elixir messages
+#### Actions
+- [ ] Provide tests for feature
+- [ ] Provide developer documentation
+
+## Release 0.2.0
 #### Features
 - [x] Add a generic TCP client
 - [x] Use an agent to keep track of active TCP clients
